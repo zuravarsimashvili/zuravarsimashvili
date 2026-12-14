@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi there, I'm Zura Varsimashvili 👋
 
-<!--
-**zuravarsimashvili/zuravarsimashvili** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Computer Science Student** at Caucasus University (School of Technology)  
+🛡️ Interested in **Cybersecurity, Defensive Tooling, and Full-Stack Web Development**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tech Stack & Tools
+- **Languages:** Python, TypeScript, JavaScript, HTML/CSS
+- **Cybersecurity & Networking:** Log Analysis, Brute-Force Detection, Socket Programming, Cryptographic Hashing (SHA-256), Threat Intelligence APIs
+- **Frameworks & Tools:** Angular, Git, GitHub, VS Code
+
+---
+
+#### 🚀 Featured Projects
+- **[Mini-SentinelAI](https://github.com/zuravarsimashvili/Mini-SentinelAI)** — Command-line defensive security engine for authentication log analysis, threat-intel blocklist matching, IP geolocation enrichment, and tamper-evident JSON reporting.
+- **[printioli-ecommerce](https://github.com/zuravarsimashvili/printioli-ecommerce)** — Modern Print-on-Demand E-Commerce SPA built with Angular featuring a custom design studio, cart management, and review system.
+- **[python-mini-apps](https://github.com/zuravarsimashvili/python-mini-apps)** — Collection of modular Python CLI applications including an ATM simulator and student management system.
